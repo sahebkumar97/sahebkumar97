@@ -7,9 +7,6 @@
 ## 👨‍💻 About Me
 
 * 💼 Software Engineer with experience in building scalable backend systems
-* 🏢 Currently working at **PhonePe**
-* 🔥 Ex-Engineer at **Amazon & ShareChat**
-* 👨‍👩‍👧‍👦 Community Head at **PrepTrain**
 * 💡 Passionate about **System Design, DSA & Scalable Architectures**
 
 ---
